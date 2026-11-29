@@ -15,11 +15,11 @@
             "id": 115110181,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T23:54:52Z",
-            "open_issues": 381,
+            "last_commit": "2026-11-29T19:04:56Z",
+            "open_issues": 382,
             "owner": "swc-project",
             "repo": "swc",
-            "stars": 34224,
+            "stars": 34222,
             "topics": [
               "babel",
               "compiler",
@@ -52,7 +52,7 @@
             "open_issues": 868,
             "owner": "meta",
             "repo": "relay",
-            "stars": 18987,
+            "stars": 18986,
             "topics": []
           },
           "first_seen": "2026-08-29T00:32:35.081Z"
@@ -73,7 +73,7 @@
             "open_issues": 923,
             "owner": "google",
             "repo": "closure-compiler",
-            "stars": 7708,
+            "stars": 7709,
             "topics": [
               "closure-compiler",
               "javascript",
@@ -105,7 +105,7 @@
             "open_issues": 284,
             "owner": "boa-dev",
             "repo": "boa",
-            "stars": 7727,
+            "stars": 7730,
             "topics": [
               "ecmascript",
               "hacktoberfest",
@@ -226,11 +226,11 @@
             "id": 413918947,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:01:56Z",
-            "open_issues": 74,
+            "last_commit": "2026-11-29T16:16:16Z",
+            "open_issues": 76,
             "owner": "vercel",
             "repo": "turborepo",
-            "stars": 31400,
+            "stars": 31401,
             "topics": [
               "build-system",
               "build-tool",
@@ -257,7 +257,7 @@
             "open_issues": 263,
             "owner": "Schniz",
             "repo": "fnm",
-            "stars": 27535,
+            "stars": 27543,
             "topics": [
               "hacktoberfest",
               "javascript",
@@ -337,7 +337,7 @@
             "open_issues": 23,
             "owner": "moonrepo",
             "repo": "proto",
-            "stars": 1459,
+            "stars": 1460,
             "topics": [
               "bun",
               "deno",
@@ -428,7 +428,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:28:34.667Z",
+    "last_updated": "2026-11-29T22:38:40.442Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of JavaScript tooling not written in JavaScript",
